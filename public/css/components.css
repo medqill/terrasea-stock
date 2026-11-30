@@ -135,9 +135,9 @@ dialog .actions { display: flex; gap: var(--s3); justify-content: flex-end; marg
 .record-grid--3 .field input, .record-grid--3 .field select { height: 44px; min-height: 44px; width: 100%; }
 .record-status-pill { display: inline-flex; align-items: center; gap: var(--s2); font-size: 13px; padding: var(--s2) var(--s3); border-radius: var(--radius); background: var(--surface-2); border: 1px solid var(--line); line-height: 1.4; }
 
-/* fieldset legend pencatatan — cegah overflow ke luar border */
+/* judul di dalam kotak pencatatan agar tidak memotong border fieldset */
 .record-fieldset { border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s3) var(--s4); margin-bottom: var(--s4); background: var(--surface-2); min-width: 0; box-sizing: border-box; }
-.record-fieldset legend { padding: 0 var(--s2); font: 600 13px var(--font-ui); color: var(--text); text-transform: uppercase; letter-spacing: .08em; white-space: normal; word-break: break-word; max-width: 100%; box-sizing: border-box; }
+.record-fieldset__title { margin: 0 0 var(--s1) 0; font: 600 13px/1.4 var(--font-ui); color: var(--text); text-transform: uppercase; letter-spacing: .08em; }
 
 /* tab ikan dengan sparkline & tren */
 .fish-tab { display: inline-flex; align-items: center; gap: var(--s2); flex-wrap: wrap; }
