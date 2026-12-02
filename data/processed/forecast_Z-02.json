@@ -1,7 +1,7 @@
 {
   "zone_id": "Z-02",
   "model_version": "RF-v1.0",
-  "generated_at": "2026-12-01T00:33:36.000Z",
+  "generated_at": "2026-12-02T09:40:22.000Z",
   "msy": 474.6,
   "tac": 379.7,
   "tac_factor": 0.8,
@@ -1499,25 +1499,25 @@
       "month": "2027-01",
       "kind": "forecast",
       "actual_catch": null,
-      "hindcast": 466.9,
+      "hindcast": 467.2,
       "msy": 474.6,
       "tac": 379.7,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": null,
-          "hindcast": 241.2,
+          "hindcast": 242.1,
           "msy": 257.3,
           "tac": 205.8
         },
         "pelagis_kecil": {
           "actual_catch": null,
-          "hindcast": 146.8,
+          "hindcast": 147.0,
           "msy": 154.9,
           "tac": 123.9
         },
         "demersal": {
           "actual_catch": null,
-          "hindcast": 78.9,
+          "hindcast": 78.1,
           "msy": 62.4,
           "tac": 49.9
         }
@@ -1961,21 +1961,12 @@
       "month": "2026-12",
       "chl": 0.36,
       "sst": 29.5,
-      "speed": 0.2,
-      "direction_deg": 211,
+      "speed": 0.18,
+      "direction_deg": 215,
       "direction_label": "Barat Daya"
     }
   ],
   "params_daily": [
-    {
-      "date": "2026-11-02",
-      "month": "2026-11",
-      "chl": 0.305,
-      "sst": 30.35,
-      "speed": 0.118,
-      "direction_deg": 263,
-      "direction_label": "Barat"
-    },
     {
       "date": "2026-11-03",
       "month": "2026-11",
@@ -2236,76 +2227,85 @@
       "speed": 0.202,
       "direction_deg": 211,
       "direction_label": "Barat Daya"
+    },
+    {
+      "date": "2026-12-02",
+      "month": "2026-12",
+      "chl": 0.359,
+      "sst": 29.52,
+      "speed": 0.156,
+      "direction_deg": 220,
+      "direction_label": "Barat Daya"
     }
   ],
   "params_forecast": [
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "day_offset": 1,
       "month": "2026-12",
-      "chl": 0.286,
-      "sst": 29.592,
-      "speed": 0.142,
-      "direction_deg": 190,
-      "direction_label": "Selatan"
-    },
-    {
-      "date": "2026-12-03",
-      "day_offset": 2,
-      "month": "2026-12",
-      "chl": 0.242,
-      "sst": 29.807,
-      "speed": 0.097,
+      "chl": 0.268,
+      "sst": 29.799,
+      "speed": 0.118,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
       "date": "2026-12-04",
-      "day_offset": 3,
+      "day_offset": 2,
       "month": "2026-12",
-      "chl": 0.229,
-      "sst": 29.577,
-      "speed": 0.058,
+      "chl": 0.259,
+      "sst": 29.636,
+      "speed": 0.071,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
       "date": "2026-12-05",
-      "day_offset": 4,
+      "day_offset": 3,
       "month": "2026-12",
-      "chl": 0.23,
-      "sst": 29.539,
-      "speed": 0.069,
+      "chl": 0.237,
+      "sst": 29.533,
+      "speed": 0.051,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
       "date": "2026-12-06",
-      "day_offset": 5,
+      "day_offset": 4,
       "month": "2026-12",
-      "chl": 0.225,
-      "sst": 29.546,
-      "speed": 0.07,
+      "chl": 0.23,
+      "sst": 29.544,
+      "speed": 0.057,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
       "date": "2026-12-07",
-      "day_offset": 6,
+      "day_offset": 5,
       "month": "2026-12",
-      "chl": 0.209,
-      "sst": 29.563,
-      "speed": 0.053,
+      "chl": 0.236,
+      "sst": 29.613,
+      "speed": 0.062,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
       "date": "2026-12-08",
+      "day_offset": 6,
+      "month": "2026-12",
+      "chl": 0.218,
+      "sst": 29.576,
+      "speed": 0.06,
+      "direction_deg": 190,
+      "direction_label": "Selatan"
+    },
+    {
+      "date": "2026-12-09",
       "day_offset": 7,
       "month": "2026-12",
-      "chl": 0.204,
-      "sst": 29.583,
-      "speed": 0.057,
+      "chl": 0.206,
+      "sst": 29.562,
+      "speed": 0.061,
       "direction_deg": 190,
       "direction_label": "Selatan"
     }
