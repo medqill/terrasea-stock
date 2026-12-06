@@ -1,7 +1,7 @@
 {
   "zone_id": "Z-01",
   "model_version": "RF-v1.0",
-  "generated_at": "2026-12-05T19:38:48.000Z",
+  "generated_at": "2026-12-06T04:38:38.000Z",
   "msy": 40.9,
   "tac": 32.7,
   "tac_factor": 0.8,
@@ -34,7 +34,7 @@
         "demersal": {
           "actual_catch": 31.7,
           "hindcast": 33.5,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -62,7 +62,7 @@
         "demersal": {
           "actual_catch": 32.0,
           "hindcast": 32.8,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -90,7 +90,7 @@
         "demersal": {
           "actual_catch": 30.9,
           "hindcast": 30.6,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -118,7 +118,7 @@
         "demersal": {
           "actual_catch": 30.8,
           "hindcast": 32.2,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -146,7 +146,7 @@
         "demersal": {
           "actual_catch": 40.2,
           "hindcast": 39.1,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -174,7 +174,7 @@
         "demersal": {
           "actual_catch": 43.5,
           "hindcast": 41.8,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -202,7 +202,7 @@
         "demersal": {
           "actual_catch": 56.7,
           "hindcast": 49.8,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -230,7 +230,7 @@
         "demersal": {
           "actual_catch": 44.8,
           "hindcast": 44.4,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -258,7 +258,7 @@
         "demersal": {
           "actual_catch": 53.7,
           "hindcast": 50.6,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -286,7 +286,7 @@
         "demersal": {
           "actual_catch": 37.4,
           "hindcast": 37.8,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -314,7 +314,7 @@
         "demersal": {
           "actual_catch": 25.1,
           "hindcast": 30.0,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -342,7 +342,7 @@
         "demersal": {
           "actual_catch": 24.6,
           "hindcast": 25.6,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -370,7 +370,7 @@
         "demersal": {
           "actual_catch": 17.5,
           "hindcast": 18.6,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -398,7 +398,7 @@
         "demersal": {
           "actual_catch": 32.1,
           "hindcast": 31.9,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -426,7 +426,7 @@
         "demersal": {
           "actual_catch": 22.9,
           "hindcast": 21.3,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -454,7 +454,7 @@
         "demersal": {
           "actual_catch": 10.1,
           "hindcast": 15.0,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -482,7 +482,7 @@
         "demersal": {
           "actual_catch": 11.2,
           "hindcast": 11.5,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -510,7 +510,7 @@
         "demersal": {
           "actual_catch": 10.9,
           "hindcast": 11.3,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -538,7 +538,7 @@
         "demersal": {
           "actual_catch": 13.9,
           "hindcast": 12.3,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -566,7 +566,7 @@
         "demersal": {
           "actual_catch": 12.8,
           "hindcast": 11.8,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -594,7 +594,7 @@
         "demersal": {
           "actual_catch": 4.6,
           "hindcast": 10.9,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -622,7 +622,7 @@
         "demersal": {
           "actual_catch": 8.0,
           "hindcast": 9.1,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -650,7 +650,7 @@
         "demersal": {
           "actual_catch": 15.0,
           "hindcast": 13.1,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -678,7 +678,7 @@
         "demersal": {
           "actual_catch": 18.0,
           "hindcast": 15.9,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -706,7 +706,7 @@
         "demersal": {
           "actual_catch": 24.0,
           "hindcast": 24.8,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -734,7 +734,7 @@
         "demersal": {
           "actual_catch": 27.0,
           "hindcast": 24.3,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -762,7 +762,7 @@
         "demersal": {
           "actual_catch": 24.3,
           "hindcast": 21.8,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -790,7 +790,7 @@
         "demersal": {
           "actual_catch": 21.0,
           "hindcast": 19.6,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -818,7 +818,7 @@
         "demersal": {
           "actual_catch": 19.9,
           "hindcast": 24.4,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -846,7 +846,7 @@
         "demersal": {
           "actual_catch": 15.1,
           "hindcast": 16.0,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -874,7 +874,7 @@
         "demersal": {
           "actual_catch": 9.5,
           "hindcast": 11.6,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -902,7 +902,7 @@
         "demersal": {
           "actual_catch": 7.3,
           "hindcast": 8.9,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -930,7 +930,7 @@
         "demersal": {
           "actual_catch": 7.4,
           "hindcast": 8.4,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -958,7 +958,7 @@
         "demersal": {
           "actual_catch": 9.5,
           "hindcast": 9.3,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -986,7 +986,7 @@
         "demersal": {
           "actual_catch": 9.4,
           "hindcast": 9.2,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1014,7 +1014,7 @@
         "demersal": {
           "actual_catch": 8.8,
           "hindcast": 9.9,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1042,7 +1042,7 @@
         "demersal": {
           "actual_catch": 8.3,
           "hindcast": 9.2,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1070,7 +1070,7 @@
         "demersal": {
           "actual_catch": 6.4,
           "hindcast": 7.3,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1098,7 +1098,7 @@
         "demersal": {
           "actual_catch": 8.1,
           "hindcast": 8.4,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1126,7 +1126,7 @@
         "demersal": {
           "actual_catch": 10.2,
           "hindcast": 9.7,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1154,7 +1154,7 @@
         "demersal": {
           "actual_catch": 24.6,
           "hindcast": 19.9,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1182,7 +1182,7 @@
         "demersal": {
           "actual_catch": 40.5,
           "hindcast": 35.6,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1210,7 +1210,7 @@
         "demersal": {
           "actual_catch": 9.1,
           "hindcast": 12.1,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1238,7 +1238,7 @@
         "demersal": {
           "actual_catch": 8.7,
           "hindcast": 9.7,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1266,7 +1266,7 @@
         "demersal": {
           "actual_catch": 17.4,
           "hindcast": 9.8,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1294,7 +1294,7 @@
         "demersal": {
           "actual_catch": 15.2,
           "hindcast": 14.5,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1322,7 +1322,7 @@
         "demersal": {
           "actual_catch": 8.8,
           "hindcast": 10.3,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1350,7 +1350,7 @@
         "demersal": {
           "actual_catch": 11.3,
           "hindcast": 9.1,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1378,7 +1378,7 @@
         "demersal": {
           "actual_catch": 19.1,
           "hindcast": 10.5,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1406,7 +1406,7 @@
         "demersal": {
           "actual_catch": 26.7,
           "hindcast": 11.6,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1434,7 +1434,7 @@
         "demersal": {
           "actual_catch": 27.5,
           "hindcast": 14.9,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1461,8 +1461,8 @@
         },
         "demersal": {
           "actual_catch": null,
-          "hindcast": 14.2,
-          "msy": 14.2,
+          "hindcast": 14.3,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1471,26 +1471,26 @@
       "month": "2027-01",
       "kind": "forecast",
       "actual_catch": null,
-      "hindcast": 34.8,
+      "hindcast": 34.4,
       "msy": 40.9,
       "tac": 32.7,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": null,
-          "hindcast": 1.6,
+          "hindcast": 1.7,
           "msy": 1.7,
           "tac": 1.4
         },
         "pelagis_kecil": {
           "actual_catch": null,
-          "hindcast": 23.0,
+          "hindcast": 22.6,
           "msy": 24.9,
           "tac": 19.9
         },
         "demersal": {
           "actual_catch": null,
           "hindcast": 10.2,
-          "msy": 14.2,
+          "msy": 14.3,
           "tac": 11.4
         }
       }
@@ -1931,23 +1931,14 @@
     },
     {
       "month": "2026-12",
-      "chl": 0.29,
+      "chl": 0.28,
       "sst": 30.2,
-      "speed": 0.17,
-      "direction_deg": 254,
+      "speed": 0.18,
+      "direction_deg": 257,
       "direction_label": "Barat"
     }
   ],
   "params_daily": [
-    {
-      "date": "2026-11-06",
-      "month": "2026-11",
-      "chl": 0.174,
-      "sst": 30.41,
-      "speed": 0.389,
-      "direction_deg": 224,
-      "direction_label": "Barat Daya"
-    },
     {
       "date": "2026-11-07",
       "month": "2026-11",
@@ -2208,76 +2199,85 @@
       "speed": 0.234,
       "direction_deg": 266,
       "direction_label": "Barat"
+    },
+    {
+      "date": "2026-12-06",
+      "month": "2026-12",
+      "chl": 0.221,
+      "sst": 30.3,
+      "speed": 0.244,
+      "direction_deg": 268,
+      "direction_label": "Barat"
     }
   ],
   "params_forecast": [
     {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "day_offset": 1,
       "month": "2026-12",
-      "chl": 0.231,
-      "sst": 29.498,
-      "speed": 0.105,
-      "direction_deg": 240,
-      "direction_label": "Barat Daya"
-    },
-    {
-      "date": "2026-12-07",
-      "day_offset": 2,
-      "month": "2026-12",
-      "chl": 0.211,
-      "sst": 29.292,
-      "speed": 0.059,
+      "chl": 0.214,
+      "sst": 29.458,
+      "speed": 0.153,
       "direction_deg": 240,
       "direction_label": "Barat Daya"
     },
     {
       "date": "2026-12-08",
-      "day_offset": 3,
+      "day_offset": 2,
       "month": "2026-12",
-      "chl": 0.218,
-      "sst": 29.329,
-      "speed": 0.099,
+      "chl": 0.221,
+      "sst": 29.299,
+      "speed": 0.083,
       "direction_deg": 240,
       "direction_label": "Barat Daya"
     },
     {
       "date": "2026-12-09",
-      "day_offset": 4,
+      "day_offset": 3,
       "month": "2026-12",
-      "chl": 0.22,
-      "sst": 29.55,
-      "speed": 0.09,
+      "chl": 0.223,
+      "sst": 29.35,
+      "speed": 0.056,
       "direction_deg": 240,
       "direction_label": "Barat Daya"
     },
     {
       "date": "2026-12-10",
-      "day_offset": 5,
+      "day_offset": 4,
       "month": "2026-12",
-      "chl": 0.229,
-      "sst": 30.385,
-      "speed": 0.107,
+      "chl": 0.221,
+      "sst": 29.563,
+      "speed": 0.094,
       "direction_deg": 240,
       "direction_label": "Barat Daya"
     },
     {
       "date": "2026-12-11",
-      "day_offset": 6,
+      "day_offset": 5,
       "month": "2026-12",
-      "chl": 0.218,
-      "sst": 30.434,
+      "chl": 0.222,
+      "sst": 30.384,
       "speed": 0.096,
       "direction_deg": 240,
       "direction_label": "Barat Daya"
     },
     {
       "date": "2026-12-12",
+      "day_offset": 6,
+      "month": "2026-12",
+      "chl": 0.222,
+      "sst": 30.451,
+      "speed": 0.108,
+      "direction_deg": 240,
+      "direction_label": "Barat Daya"
+    },
+    {
+      "date": "2026-12-13",
       "day_offset": 7,
       "month": "2026-12",
-      "chl": 0.221,
-      "sst": 29.637,
-      "speed": 0.1,
+      "chl": 0.222,
+      "sst": 29.569,
+      "speed": 0.096,
       "direction_deg": 240,
       "direction_label": "Barat Daya"
     }
