@@ -1,7 +1,7 @@
 {
   "zone_id": "Z-01",
   "model_version": "RF-v1.0",
-  "generated_at": "2026-12-08T22:43:45.000Z",
+  "generated_at": "2026-12-09T08:19:40.000Z",
   "msy": 40.9,
   "tac": 32.7,
   "tac_factor": 0.8,
@@ -1471,7 +1471,7 @@
       "month": "2027-01",
       "kind": "forecast",
       "actual_catch": null,
-      "hindcast": 34.1,
+      "hindcast": 33.9,
       "msy": 40.9,
       "tac": 32.7,
       "by_group": {
@@ -1483,7 +1483,7 @@
         },
         "pelagis_kecil": {
           "actual_catch": null,
-          "hindcast": 22.2,
+          "hindcast": 22.0,
           "msy": 25.1,
           "tac": 20.1
         },
@@ -1931,23 +1931,14 @@
     },
     {
       "month": "2026-12",
-      "chl": 0.26,
-      "sst": 30.3,
-      "speed": 0.21,
-      "direction_deg": 243,
+      "chl": 0.25,
+      "sst": 30.4,
+      "speed": 0.2,
+      "direction_deg": 237,
       "direction_label": "Barat Daya"
     }
   ],
   "params_daily": [
-    {
-      "date": "2026-11-09",
-      "month": "2026-11",
-      "chl": 0.18,
-      "sst": 30.63,
-      "speed": 0.208,
-      "direction_deg": 235,
-      "direction_label": "Barat Daya"
-    },
     {
       "date": "2026-11-10",
       "month": "2026-11",
@@ -2208,76 +2199,85 @@
       "speed": 0.37,
       "direction_deg": 202,
       "direction_label": "Barat Daya"
+    },
+    {
+      "date": "2026-12-09",
+      "month": "2026-12",
+      "chl": 0.189,
+      "sst": 31.63,
+      "speed": 0.233,
+      "direction_deg": 185,
+      "direction_label": "Selatan"
     }
   ],
   "params_forecast": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "day_offset": 1,
       "month": "2026-12",
-      "chl": 0.225,
-      "sst": 29.662,
-      "speed": 0.257,
-      "direction_deg": 240,
-      "direction_label": "Barat Daya"
-    },
-    {
-      "date": "2026-12-10",
-      "day_offset": 2,
-      "month": "2026-12",
-      "chl": 0.224,
-      "sst": 29.226,
-      "speed": 0.145,
+      "chl": 0.203,
+      "sst": 29.599,
+      "speed": 0.113,
       "direction_deg": 240,
       "direction_label": "Barat Daya"
     },
     {
       "date": "2026-12-11",
-      "day_offset": 3,
+      "day_offset": 2,
       "month": "2026-12",
-      "chl": 0.227,
-      "sst": 29.315,
-      "speed": 0.116,
+      "chl": 0.233,
+      "sst": 29.387,
+      "speed": 0.1,
       "direction_deg": 240,
       "direction_label": "Barat Daya"
     },
     {
       "date": "2026-12-12",
-      "day_offset": 4,
+      "day_offset": 3,
       "month": "2026-12",
-      "chl": 0.22,
-      "sst": 29.474,
-      "speed": 0.055,
+      "chl": 0.217,
+      "sst": 29.358,
+      "speed": 0.084,
       "direction_deg": 240,
       "direction_label": "Barat Daya"
     },
     {
       "date": "2026-12-13",
-      "day_offset": 5,
+      "day_offset": 4,
       "month": "2026-12",
-      "chl": 0.221,
-      "sst": 30.287,
-      "speed": 0.103,
+      "chl": 0.22,
+      "sst": 29.425,
+      "speed": 0.083,
       "direction_deg": 240,
       "direction_label": "Barat Daya"
     },
     {
       "date": "2026-12-14",
-      "day_offset": 6,
+      "day_offset": 5,
       "month": "2026-12",
-      "chl": 0.222,
-      "sst": 30.457,
-      "speed": 0.093,
+      "chl": 0.219,
+      "sst": 29.851,
+      "speed": 0.079,
       "direction_deg": 240,
       "direction_label": "Barat Daya"
     },
     {
       "date": "2026-12-15",
+      "day_offset": 6,
+      "month": "2026-12",
+      "chl": 0.221,
+      "sst": 30.455,
+      "speed": 0.084,
+      "direction_deg": 240,
+      "direction_label": "Barat Daya"
+    },
+    {
+      "date": "2026-12-16",
       "day_offset": 7,
       "month": "2026-12",
       "chl": 0.222,
-      "sst": 29.745,
-      "speed": 0.112,
+      "sst": 29.937,
+      "speed": 0.083,
       "direction_deg": 240,
       "direction_label": "Barat Daya"
     }
