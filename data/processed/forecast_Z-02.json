@@ -1,9 +1,9 @@
 {
   "zone_id": "Z-02",
   "model_version": "RF-v1.0",
-  "generated_at": "2026-12-10T01:54:18.000Z",
+  "generated_at": "2026-12-11T04:56:27.000Z",
   "msy": 475.1,
-  "tac": 380.0,
+  "tac": 380.1,
   "tac_factor": 0.8,
   "metrics": {
     "rmse": 32.08,
@@ -17,7 +17,7 @@
       "actual_catch": 618.0,
       "hindcast": 526.5,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 476.0,
@@ -45,7 +45,7 @@
       "actual_catch": 401.9,
       "hindcast": 453.2,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 329.3,
@@ -73,7 +73,7 @@
       "actual_catch": 421.1,
       "hindcast": 454.5,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 346.8,
@@ -101,7 +101,7 @@
       "actual_catch": 575.3,
       "hindcast": 517.4,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 474.3,
@@ -129,7 +129,7 @@
       "actual_catch": 667.1,
       "hindcast": 586.8,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 547.8,
@@ -157,7 +157,7 @@
       "actual_catch": 541.8,
       "hindcast": 512.0,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 450.1,
@@ -185,7 +185,7 @@
       "actual_catch": 374.0,
       "hindcast": 401.9,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 246.8,
@@ -213,7 +213,7 @@
       "actual_catch": 352.8,
       "hindcast": 366.1,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 221.0,
@@ -241,7 +241,7 @@
       "actual_catch": 541.5,
       "hindcast": 499.7,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 388.9,
@@ -269,7 +269,7 @@
       "actual_catch": 527.8,
       "hindcast": 502.1,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 374.3,
@@ -297,7 +297,7 @@
       "actual_catch": 359.0,
       "hindcast": 394.3,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 229.2,
@@ -325,7 +325,7 @@
       "actual_catch": 387.5,
       "hindcast": 395.8,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 270.0,
@@ -353,7 +353,7 @@
       "actual_catch": 449.1,
       "hindcast": 443.4,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 357.6,
@@ -381,7 +381,7 @@
       "actual_catch": 416.5,
       "hindcast": 431.8,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 358.1,
@@ -409,7 +409,7 @@
       "actual_catch": 431.7,
       "hindcast": 437.7,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 326.5,
@@ -437,7 +437,7 @@
       "actual_catch": 585.6,
       "hindcast": 525.7,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 362.9,
@@ -465,7 +465,7 @@
       "actual_catch": 517.9,
       "hindcast": 497.3,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 277.1,
@@ -493,7 +493,7 @@
       "actual_catch": 525.4,
       "hindcast": 502.4,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 361.3,
@@ -521,7 +521,7 @@
       "actual_catch": 314.8,
       "hindcast": 347.6,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 156.2,
@@ -549,7 +549,7 @@
       "actual_catch": 230.3,
       "hindcast": 275.0,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 98.6,
@@ -577,7 +577,7 @@
       "actual_catch": 283.3,
       "hindcast": 309.4,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 141.3,
@@ -605,7 +605,7 @@
       "actual_catch": 368.2,
       "hindcast": 385.4,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 214.0,
@@ -633,7 +633,7 @@
       "actual_catch": 466.3,
       "hindcast": 446.4,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 272.1,
@@ -661,7 +661,7 @@
       "actual_catch": 528.7,
       "hindcast": 496.1,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 351.2,
@@ -689,7 +689,7 @@
       "actual_catch": 404.6,
       "hindcast": 429.1,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 298.1,
@@ -717,7 +717,7 @@
       "actual_catch": 604.7,
       "hindcast": 568.8,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 455.5,
@@ -745,7 +745,7 @@
       "actual_catch": 621.7,
       "hindcast": 589.4,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 416.4,
@@ -773,7 +773,7 @@
       "actual_catch": 585.4,
       "hindcast": 570.2,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 283.1,
@@ -801,7 +801,7 @@
       "actual_catch": 441.6,
       "hindcast": 479.5,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 236.6,
@@ -829,7 +829,7 @@
       "actual_catch": 394.9,
       "hindcast": 452.4,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 249.8,
@@ -857,7 +857,7 @@
       "actual_catch": 661.7,
       "hindcast": 586.8,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 254.6,
@@ -885,7 +885,7 @@
       "actual_catch": 641.3,
       "hindcast": 602.8,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 311.2,
@@ -913,7 +913,7 @@
       "actual_catch": 465.5,
       "hindcast": 481.4,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 245.8,
@@ -941,7 +941,7 @@
       "actual_catch": 309.5,
       "hindcast": 362.0,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 180.7,
@@ -969,7 +969,7 @@
       "actual_catch": 417.6,
       "hindcast": 396.6,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 221.8,
@@ -997,7 +997,7 @@
       "actual_catch": 359.6,
       "hindcast": 367.3,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 204.7,
@@ -1025,7 +1025,7 @@
       "actual_catch": 316.1,
       "hindcast": 335.5,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 183.7,
@@ -1053,7 +1053,7 @@
       "actual_catch": 418.2,
       "hindcast": 395.9,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 220.4,
@@ -1081,7 +1081,7 @@
       "actual_catch": 487.2,
       "hindcast": 460.8,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 206.3,
@@ -1109,7 +1109,7 @@
       "actual_catch": 437.3,
       "hindcast": 434.5,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 192.9,
@@ -1137,7 +1137,7 @@
       "actual_catch": 423.9,
       "hindcast": 446.5,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 186.8,
@@ -1165,7 +1165,7 @@
       "actual_catch": 411.2,
       "hindcast": 452.6,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 179.1,
@@ -1193,7 +1193,7 @@
       "actual_catch": 478.3,
       "hindcast": 466.7,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 246.0,
@@ -1221,7 +1221,7 @@
       "actual_catch": 454.9,
       "hindcast": 514.3,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 239.4,
@@ -1249,7 +1249,7 @@
       "actual_catch": 435.5,
       "hindcast": 492.5,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 232.9,
@@ -1277,7 +1277,7 @@
       "actual_catch": 369.5,
       "hindcast": 437.7,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 207.4,
@@ -1305,7 +1305,7 @@
       "actual_catch": 483.9,
       "hindcast": 405.1,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 248.9,
@@ -1333,7 +1333,7 @@
       "actual_catch": 443.1,
       "hindcast": 431.1,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 226.0,
@@ -1361,7 +1361,7 @@
       "actual_catch": 454.2,
       "hindcast": 464.9,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 230.0,
@@ -1389,7 +1389,7 @@
       "actual_catch": 397.5,
       "hindcast": 448.2,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 202.9,
@@ -1417,7 +1417,7 @@
       "actual_catch": 339.1,
       "hindcast": 498.6,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 166.3,
@@ -1445,7 +1445,7 @@
       "actual_catch": 574.6,
       "hindcast": 466.4,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": 301.9,
@@ -1473,7 +1473,7 @@
       "actual_catch": null,
       "hindcast": 475.1,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": null,
@@ -1499,25 +1499,25 @@
       "month": "2027-01",
       "kind": "forecast",
       "actual_catch": null,
-      "hindcast": 467.6,
+      "hindcast": 466.8,
       "msy": 475.1,
-      "tac": 380.0,
+      "tac": 380.1,
       "by_group": {
         "pelagis_besar": {
           "actual_catch": null,
-          "hindcast": 242.9,
+          "hindcast": 241.2,
           "msy": 257.3,
           "tac": 205.8
         },
         "pelagis_kecil": {
           "actual_catch": null,
-          "hindcast": 147.1,
+          "hindcast": 146.9,
           "msy": 154.9,
           "tac": 123.9
         },
         "demersal": {
           "actual_catch": null,
-          "hindcast": 77.5,
+          "hindcast": 78.6,
           "msy": 62.9,
           "tac": 50.3
         }
@@ -1959,23 +1959,14 @@
     },
     {
       "month": "2026-12",
-      "chl": 0.36,
-      "sst": 29.8,
-      "speed": 0.28,
-      "direction_deg": 210,
+      "chl": 0.35,
+      "sst": 29.9,
+      "speed": 0.27,
+      "direction_deg": 209,
       "direction_label": "Barat Daya"
     }
   ],
   "params_daily": [
-    {
-      "date": "2026-11-11",
-      "month": "2026-11",
-      "chl": 0.241,
-      "sst": 30.48,
-      "speed": 0.096,
-      "direction_deg": 290,
-      "direction_label": "Barat"
-    },
     {
       "date": "2026-11-12",
       "month": "2026-11",
@@ -2236,75 +2227,84 @@
       "speed": 0.647,
       "direction_deg": 200,
       "direction_label": "Selatan"
+    },
+    {
+      "date": "2026-12-11",
+      "month": "2026-12",
+      "chl": 0.316,
+      "sst": 31.07,
+      "speed": 0.214,
+      "direction_deg": 196,
+      "direction_label": "Selatan"
     }
   ],
   "params_forecast": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "day_offset": 1,
       "month": "2026-12",
-      "chl": 0.312,
-      "sst": 29.901,
+      "chl": 0.292,
+      "sst": 29.839,
       "speed": 0.141,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "day_offset": 2,
       "month": "2026-12",
       "chl": 0.273,
-      "sst": 29.438,
+      "sst": 29.487,
       "speed": 0.096,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "day_offset": 3,
       "month": "2026-12",
-      "chl": 0.253,
-      "sst": 29.299,
+      "chl": 0.241,
+      "sst": 29.491,
       "speed": 0.058,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "day_offset": 4,
       "month": "2026-12",
-      "chl": 0.248,
-      "sst": 29.343,
+      "chl": 0.227,
+      "sst": 29.603,
       "speed": 0.069,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "day_offset": 5,
       "month": "2026-12",
-      "chl": 0.234,
-      "sst": 29.444,
+      "chl": 0.227,
+      "sst": 29.832,
       "speed": 0.07,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "day_offset": 6,
       "month": "2026-12",
-      "chl": 0.233,
-      "sst": 29.717,
+      "chl": 0.212,
+      "sst": 29.667,
       "speed": 0.053,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "day_offset": 7,
       "month": "2026-12",
-      "chl": 0.229,
-      "sst": 29.823,
+      "chl": 0.203,
+      "sst": 29.528,
       "speed": 0.057,
       "direction_deg": 190,
       "direction_label": "Selatan"
