@@ -3678,7 +3678,7 @@
           "note": "Wilayah tangkapan perairan Karangantu"
         },
         "model_version": "RF-v1.0",
-        "generated_at": "2026-12-17T17:24:27.000Z"
+        "generated_at": "2026-12-18T02:59:06.000Z"
       }
     },
     {
@@ -10542,16 +10542,16 @@
         "touches_coast": true,
         "month": "2026-12",
         "msy": {
-          "pelagis_besar": 255.2,
+          "pelagis_besar": 254.0,
           "pelagis_kecil": 155.2,
           "demersal": 62.6,
-          "total": 473.0
+          "total": 471.8
         },
         "tac": {
-          "pelagis_besar": 204.1,
+          "pelagis_besar": 203.2,
           "pelagis_kecil": 124.2,
           "demersal": 50.1,
-          "total": 378.4
+          "total": 377.4
         },
         "abundance": {
           "pelagis_besar": "high",
@@ -10563,7 +10563,7 @@
           "note": "Wilayah tangkapan perairan Lebak"
         },
         "model_version": "RF-v1.0",
-        "generated_at": "2026-12-17T17:24:27.000Z"
+        "generated_at": "2026-12-18T02:59:06.000Z"
       }
     }
   ]
