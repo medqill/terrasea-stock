@@ -1,7 +1,7 @@
 {
   "zone_id": "Z-02",
   "model_version": "RF-v1.0",
-  "generated_at": "2026-12-23T18:21:40.000Z",
+  "generated_at": "2026-12-24T03:56:46.000Z",
   "msy": 467.9,
   "tac": 374.3,
   "tac_factor": 0.8,
@@ -1959,23 +1959,14 @@
     },
     {
       "month": "2026-12",
-      "chl": 0.3,
+      "chl": 0.29,
       "sst": 30.6,
-      "speed": 0.11,
-      "direction_deg": 214,
+      "speed": 0.1,
+      "direction_deg": 212,
       "direction_label": "Barat Daya"
     }
   ],
   "params_daily": [
-    {
-      "date": "2026-11-24",
-      "month": "2026-11",
-      "chl": 0.348,
-      "sst": 30.09,
-      "speed": 0.095,
-      "direction_deg": 266,
-      "direction_label": "Barat"
-    },
     {
       "date": "2026-11-25",
       "month": "2026-11",
@@ -2236,76 +2227,85 @@
       "speed": 0.299,
       "direction_deg": 40,
       "direction_label": "Barat"
+    },
+    {
+      "date": "2026-12-24",
+      "month": "2026-12",
+      "chl": 0.191,
+      "sst": 30.14,
+      "speed": 0.103,
+      "direction_deg": 102,
+      "direction_label": "Barat"
     }
   ],
   "params_forecast": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "day_offset": 1,
       "month": "2026-12",
-      "chl": 0.214,
-      "sst": 29.565,
-      "speed": 0.141,
-      "direction_deg": 190,
-      "direction_label": "Selatan"
-    },
-    {
-      "date": "2026-12-25",
-      "day_offset": 2,
-      "month": "2026-12",
-      "chl": 0.215,
-      "sst": 29.444,
-      "speed": 0.096,
+      "chl": 0.2,
+      "sst": 29.502,
+      "speed": 0.065,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
       "date": "2026-12-26",
-      "day_offset": 3,
+      "day_offset": 2,
       "month": "2026-12",
       "chl": 0.228,
-      "sst": 29.489,
-      "speed": 0.058,
+      "sst": 29.522,
+      "speed": 0.063,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
       "date": "2026-12-27",
-      "day_offset": 4,
+      "day_offset": 3,
       "month": "2026-12",
-      "chl": 0.23,
-      "sst": 29.597,
-      "speed": 0.069,
-      "direction_deg": 190,
-      "direction_label": "Selatan"
-    },
-    {
-      "date": "2026-12-28",
-      "day_offset": 5,
-      "month": "2026-12",
-      "chl": 0.223,
-      "sst": 29.83,
+      "chl": 0.24,
+      "sst": 29.638,
       "speed": 0.07,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
-      "date": "2026-12-29",
-      "day_offset": 6,
+      "date": "2026-12-28",
+      "day_offset": 4,
       "month": "2026-12",
-      "chl": 0.207,
-      "sst": 29.807,
+      "chl": 0.221,
+      "sst": 29.699,
+      "speed": 0.056,
+      "direction_deg": 190,
+      "direction_label": "Selatan"
+    },
+    {
+      "date": "2026-12-29",
+      "day_offset": 5,
+      "month": "2026-12",
+      "chl": 0.206,
+      "sst": 29.534,
       "speed": 0.053,
       "direction_deg": 190,
       "direction_label": "Selatan"
     },
     {
       "date": "2026-12-30",
+      "day_offset": 6,
+      "month": "2026-12",
+      "chl": 0.2,
+      "sst": 29.53,
+      "speed": 0.062,
+      "direction_deg": 190,
+      "direction_label": "Selatan"
+    },
+    {
+      "date": "2026-12-31",
       "day_offset": 7,
       "month": "2026-12",
-      "chl": 0.205,
-      "sst": 29.555,
-      "speed": 0.057,
+      "chl": 0.232,
+      "sst": 29.627,
+      "speed": 0.061,
       "direction_deg": 190,
       "direction_label": "Selatan"
     }
